@@ -14,15 +14,15 @@
 $servername = "localhost";
 
 // REPLACE with your Database name
-$dbname = "id10006836_plc";
+$dbname = "DB_NAME";
 // REPLACE with Database user
-$username = "id10006836_upyplc";
+$username = "DB_USERNAME";
 // REPLACE with Database user password
 $password = "DB_PASSWORD";
 
 // Keep this API Key value to be compatible with the ESP32 code provided in the project page. 
 // If you change this value, the ESP32 sketch needs to match
-$api_key_value = "tPmAT5Ab3j7F9";
+$api_key_value = "API_KEY";
 
 $api_key= $sensor = $location = $value1 = $value2 = $value3 = "";
 
